@@ -6,6 +6,8 @@ w/ freeCodeCamp.org
 
 Python is a _general-purpose_ programming language known for its **simplicity** and **flexibility**.
 
+Python is generally used for **automating repetitive tasks** like extracting data from spreadsheets, sending emails, and managing files.
+
 - Data scientists use Python to _clean data_, _calculate statistics_, find _patterns_, and create _charts_.
 
 - in web development, it's used to handle _server-side_ tasks like user accounts, form submissions, and saving information.
@@ -17,8 +19,6 @@ Python is a _general-purpose_ programming language known for its **simplicity** 
 - Python runs well on _micro-computers_, making it useful for **IoT** projects.
 
 - Python is also widely used to build and train **machine learning** models.
-
-Python is generally used for **automating repetitive tasks** like extracting data from spreadsheets, sending emails, and managing files.
 
 &nbsp;
 
