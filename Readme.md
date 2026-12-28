@@ -33,21 +33,56 @@ The `print()` function is used to display text on to a terminal.
 
 ## Variables
 
-in Python, variable names are all **lowercase** words separated by underscores (`_`).
+Variables are like labeled **boxes for storing and referencing data** of different types.
 
-- This is known as **snake case**.
-
-&nbsp;
-
-Variable names in Python can only contain **letters**, **numbers**, and **underscores** (`_`), and CANNOT start with a _number_. 
-
-- Using "special characters" or starting with a number will cause an _error_.
+```py
+name = 'John Doe'
+age = 25
+```
 
 &nbsp;
 
-Good variable names **describe the value they hold**.
+### Variable Naming Rules
 
-- Avoid names that make your code harder to understand.
+- Variable names can only **start with a letter _or_ an underscore** (`_`).
+  - NOT with a **number**.
+
+- Variable names can contain letters (`a-z, A-Z`), digits (`0-9`), and underscores (`_`).
+- Variable names are **_case-sensitive_**.
+  - `age`, `Age`, and `AGE` are all considered _unique_.
+
+- Variable names cannot be one of Python's **reserved keywords** such as `if`, `class`, or `def`.
+
+&nbsp;
+
+### Variable Naming Conventions
+
+- Variable names should be in **lowercase**, with words **separated by an underscore** (`_`).
+  - This is called _snake case_.
+
+    ```py
+    my_variable_name = 'freeCodeCamp'
+    ```
+
+- Use **descriptive names** for variables.
+  - For example, if you want to save a _user's age_ as a variable, `user_age` is better than `age` or an abbreviation like `ua`.
+
+    ```py
+    user_age = 30
+    ```
+
+    - Good variable names **describe the value they hold**.
+
+- Avoid using _single-letter_ variable names.
+  - _Single-letter_ names are common in Python, but they should be avoided because they communicate NO purpose or meaning.
+
+    ```py
+    x = 56 # What do you mean by x?
+    ```
+
+    - Avoid names that make your code _harder to understand_.
+
+    &nbsp;
 
 &nbsp;
 
@@ -59,11 +94,9 @@ in Python, One can assign one variable to the value of another variable.
 
 ## Comments
 
-Comments are used to leave notes and explanations in your code.
+Comments are used to leave **notes** and **explanations** in your code.
 
-Comments in Python start with the hash symbol (`#`).
-
-They look like this:
+Comments in Python start with the hash or pound symbol (`#`).
 
 ```python
 # This is a comment
@@ -73,7 +106,25 @@ They look like this:
 
 &nbsp;
 
-## String Concatenation
+_Multi-line_ comments can be created by using consecutive _single-line_ comments:
+
+```py
+# This is a
+# multi-line
+# comment
+```
+
+&nbsp;
+
+## Common Data Types
+
+&nbsp;
+
+## Strings
+
+&nbsp;
+
+### String Concatenation
 
 Strings can be joined together with the plus (`+`) operator. This is known as _concatenation_.
 
@@ -93,7 +144,7 @@ String repetition lets you **repeat a string a specified number of times** using
 
 &nbsp;
 
-##  Escape Sequence Characters
+## Escape Sequence Characters
 
 ```text
 '('.')__/'
@@ -101,7 +152,7 @@ String repetition lets you **repeat a string a specified number of times** using
 
 if you try to assign the above string to a variable, Python would treat the second apostrophe(`'`) as the end of the string and the rest of the text would cause an _error_.
 
-To include a quote inside a string, one needs to add a backslash (`\`) in front of it. This is called _escaping_. 
+To include a quote inside a string, one needs to add a backslash (`\`) in front of it. This is called _escaping_.
 
 The backslash (`\`) and quote (`'`) together form an **escape sequence**.
 
