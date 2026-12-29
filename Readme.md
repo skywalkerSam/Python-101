@@ -86,12 +86,6 @@ age = 25
 
 &nbsp;
 
-### Dynamic Variables
-
-in Python, One can assign one variable to the value of another variable.
-
-&nbsp;
-
 ## Comments
 
 Comments are used to leave **notes** and **explanations** in your code.
@@ -116,11 +110,69 @@ _Multi-line_ comments can be created by using consecutive _single-line_ comments
 
 &nbsp;
 
-## Common Data Types
+## Data Types
+
+Programming languages use _data types_ so they know how to store and work with different kinds of information.
+
+A data type describes **the kind of value a variable holds**.
+
+- For example, a _number_ or a piece of text (_string_).
 
 &nbsp;
 
-## Strings
+Python is a **dynamically typed language**.
+
+This means you do not specify a variable's data type when you create it.
+
+```py
+name = 'John Doe' # Python knows this is a string
+age = 25 # Python knows this is an integer
+```
+
+- **Python determines the data type** based on the assigned value.
+
+&nbsp;
+
+This also means that a variable can be easily _re-assigned_ to another value of a different type.
+
+```py
+age = 25
+age = 'Twenty-five'
+```
+
+- After the second assignment, `age` contains a _string_ instead of an _integer_.
+
+&nbsp;
+
+### Common Data Types
+
+**integer**
+
+- A whole number _without_ decimals, for example, `10` or `-5`.
+
+**Float**
+
+- A number with a decimal point, like `4.41` or `-0.4`.
+
+**String**
+
+- A sequence of characters enclosed in single(`''`) or double quotation(`""`) marks, like `'Hello!'` or `"Hello!"`.
+
+**Boolean**
+
+- A _true_ or _false_ type, written as `True` or `False`.
+
+&nbsp;
+
+### `type()`
+
+&nbsp;
+
+### `isinstance()`
+
+&nbsp;
+
+## Working w/ Strings
 
 &nbsp;
 
@@ -132,7 +184,7 @@ Strings can be joined together with the plus (`+`) operator. This is known as _c
 
 &nbsp;
 
-## String Repetition
+### String Repetition
 
 String repetition lets you **repeat a string a specified number of times** using the asterisk (`*`) operator.
 
