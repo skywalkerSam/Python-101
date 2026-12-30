@@ -166,9 +166,43 @@ age = 'Twenty-five'
 
 ### `type()`
 
+it is used to know/print the variable's type.
+
+```py
+my_integer_var = 10
+print(type(my_integer_var))  # <class 'int'>
+
+my_float_var = 4.50
+print(type(my_float_var))  # <class 'float'>
+
+my_string_var = 'hello'
+print(type(my_string_var))  # <class 'str'>
+
+my_boolean_var = True
+print(type(my_boolean_var))  # <class 'bool'>
+```
+
 &nbsp;
 
 ### `isinstance()`
+
+it lets you **check if a variable matches a specific data type**.
+
+- it takes a _value_ and the _type_ you want to check it against, then **returns** a **boolean**.
+
+  ```py
+  account_balance = '12'
+  isinstance(account_balance, int) # False
+  ```
+
+- it also allows you to **check for multiple types** at once.
+
+  ```py
+  account_balance = 12
+  isinstance(account_balance, (int, float)) # True
+  ```
+
+  - if account_balance were `12.0`, `isinstance()` would still return `True` because you are checking for _integer_ or _float_.
 
 &nbsp;
 
