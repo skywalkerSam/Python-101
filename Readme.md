@@ -202,11 +202,145 @@ it lets you **check if a variable matches a specific data type**.
   isinstance(account_balance, (int, float)) # True
   ```
 
-  - if account_balance were `12.0`, `isinstance()` would still return `True` because you are checking for _integer_ or _float_.
+  - if account*balance were `12.0`, `isinstance()` would still return `True` because you are checking for \_integer* or _float_.
 
 &nbsp;
 
-## Working w/ Strings
+## Strings
+
+A **string** is a sequence of characters surrounded by either single(`''`) or double quotation(`""`) marks.
+
+```py
+my_str_1 = 'Hello'
+my_str_2 = "World"
+```
+
+&nbsp;
+
+### Multiline Strings
+
+Triple double quotes(`""" """`) or triple single quotes(`''' '''`) make up a multiline string.
+
+```py
+my_str_3 = """Multiline
+string"""
+my_str_4 = '''Another
+multiline
+string'''
+```
+
+&nbsp;
+
+### Quotation Marks inside Strings
+
+if your string contains either single or double quotation marks, then you have two options:
+
+- Use the **opposite kind of quotes**.
+  - i.e., if your string contains single quotes(`'`), use double quote(`""`)s to wrap the string, and _**vice-versa**_:
+
+  ```py
+  msg = "It's a sunny day"
+  quote = 'She said, "Hello World!"'
+  ```
+
+- **Escape** the single or double quotation mark in the string with a backslash (`\`).
+  - With this method, you can use either single or double quotation marks to wrap the string itself:
+
+  ```py
+  msg = 'It\'s a sunny day'
+  quote = "She said, \"Hello!\""
+  ```
+
+&nbsp;
+
+### The `in` Operator
+
+Sometimes, you may need to **check if a string contains one _or_ more characters**.
+
+For that, Python provides the `in` operator, which **returns** a **boolean** that specifies whether the character or characters exist in the string or not.
+
+```py
+my_str = 'Hello world'
+
+print('Hello' in my_str)  # True
+print('hey' in my_str)    # False
+print('hi' in my_str)    # False
+print('e' in my_str)  # True
+print('f' in my_str)  # False
+```
+
+&nbsp;
+
+### The `len()` Function
+
+To get the **length of a string**, you can use the _built-in_ `len()` function.
+
+```py
+my_str = 'Hello world'
+print(len(my_str))  # 11
+```
+
+&nbsp;
+
+### indexing Strings
+
+Each character in a string has a _position_ called an **index**.
+
+Accessing individual characters by their _index_ is called **indexing**.
+
+The index is **_zero-based_**, meaning that the index of the **first** character of a string is `0`, the index of the **second** character is `1`, and so on...
+
+To **access a character by its index**, you use square brackets (`[]`) with the _index_ of the character you want to access inside.
+
+```PY
+my_str = "Hello world"
+
+print(my_str[0])  # H
+print(my_str[6])  # w
+```
+
+- **Negative indexing** is also allowed, so you can get the **last** character of any string with `-1`, the _**second-to-last**_ character with `-2`, and so on...
+
+  ```py
+  my_str = 'Hello world'
+  print(my_str[-1])  # d
+  print(my_str[-2]) # l
+  ```
+
+&nbsp;
+
+### String immutability
+
+in Python, values can be _mutable_ or _immutable_. 
+
+- A **mutable** value **can be changed** after it is created, while an **immutable** value **cannot**.
+
+&nbsp;
+
+You can point a variable at a _new value_, which is called **reassignment**.
+
+- But you **cannot change an immutable value** itself by _adding_, _removing_, or _replacing_ any of its elements.
+
+&nbsp;
+
+**Strings are immutable** in Python, but you can still _reassign a variable_ to a different string:
+
+```py
+greeting = 'hi'
+greeting = 'hello'
+print(greeting) # hello
+```
+
+But **direct modification** of a _string_ is **NOT allowed**:
+
+```py
+greeting = 'hi'
+greeting[0] = 'H' # TypeError: 'str' object does not support item assignment
+```
+
+&nbsp;
+
+`NOTE:` **integers**, **floats**, and **booleans** are also **immutable**. 
 
 &nbsp;
 
@@ -214,7 +348,15 @@ it lets you **check if a variable matches a specific data type**.
 
 Strings can be joined together with the plus (`+`) operator. This is known as _concatenation_.
 
+```py
+print("hello " + "world!") # hello world!
+```
+
 - Concatenating the two strings together displays them _without_ a space.
+
+&nbsp;
+
+### String Interpolation
 
 &nbsp;
 
@@ -230,7 +372,7 @@ String repetition lets you **repeat a string a specified number of times** using
 
 &nbsp;
 
-## Escape Sequence Characters
+## Escape Sequences
 
 ```text
 '('.')__/'
@@ -240,7 +382,13 @@ if you try to assign the above string to a variable, Python would treat the seco
 
 To include a quote inside a string, one needs to add a backslash (`\`) in front of it. This is called _escaping_.
 
+&nbsp;
+
 The backslash (`\`) and quote (`'`) together form an **escape sequence**.
+
+The backslash can also be combined with other characters to **represent characters that are hard to type directly in a string**.
+
+&nbsp;
 
 Here's the resulted string you need to enter in order to get the desired string above:
 
@@ -250,17 +398,30 @@ Here's the resulted string you need to enter in order to get the desired string 
 
 - The backslashes won't be displayed on to the terminal. Only the apostrophes will.
 
-&nbsp;
-
-`NOTE:` Or you can just use double quotes(`"`).
+- Or you can just use double quotes(`""`).
 
 &nbsp;
 
-### Special Characters
+### Escape Sequence Characters
 
-`\n`: New line
+```py
+print('Hello\nworld')
+# Hello
+# world
+
+print('Name:\tAlice')  # Name:   Alice
+print('C:\\Users\\Alice')  # C:\Users\Alice
+```
+
+- `\n`: A new line
+
+- `\t`: A Tab
+
+- `\\`: A single backslash
 
 &nbsp;
+
+##
 
 &nbsp;
 
