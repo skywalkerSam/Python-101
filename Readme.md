@@ -311,7 +311,7 @@ print(my_str[6])  # w
 
 ### String immutability
 
-in Python, values can be _mutable_ or _immutable_. 
+in Python, values can be _mutable_ or _immutable_.
 
 - A **mutable** value **can be changed** after it is created, while an **immutable** value **cannot**.
 
@@ -340,35 +340,7 @@ greeting[0] = 'H' # TypeError: 'str' object does not support item assignment
 
 &nbsp;
 
-`NOTE:` **integers**, **floats**, and **booleans** are also **immutable**. 
-
-&nbsp;
-
-### String Concatenation
-
-Strings can be joined together with the plus (`+`) operator. This is known as _concatenation_.
-
-```py
-print("hello " + "world!") # hello world!
-```
-
-- Concatenating the two strings together displays them _without_ a space.
-
-&nbsp;
-
-### String Interpolation
-
-&nbsp;
-
-### String Repetition
-
-String repetition lets you **repeat a string a specified number of times** using the asterisk (`*`) operator.
-
-```python
-'-' * 34
-```
-
-- This will repeat the string (`-`), 34 times.
+`NOTE:` **integers**, **floats**, and **booleans** are also **immutable**.
 
 &nbsp;
 
@@ -421,7 +393,125 @@ print('C:\\Users\\Alice')  # C:\Users\Alice
 
 &nbsp;
 
-##
+## String Concatenation
+
+in Python, you can **combine multiple strings together** with the plus (`+`) operator. This process is called _string concatenation_.
+
+```py
+my_str_1 = 'Hello'
+my_str_2 = "World"
+
+str_plus_str = my_str_1 + ' ' + my_str_2
+print(str_plus_str) # Hello World
+```
+
+- An `' '` because concatenating the two strings together displays them _without_ a space.
+
+&nbsp;
+
+### Concatenating Strings with Numbers is NOT Allowed!
+
+Concatenation only works with strings.
+
+if you try to concatenate a _string_ with a _number_, you'll get a `TypeError`:
+
+```py
+name = 'John Doe'
+age = 26
+
+name_and_age = name + age # TypeError: can only concatenate str (not "int") to str
+```
+
+- This happens because unlike JavaScript, Python does NOT automatically convert other data types like _integers_ into _strings_ when you concatenate them.
+  - Python requires all elements to be strings before concatenation.
+
+&nbsp;
+
+### The `str()` Function (String Typecasting)
+
+To fix that, you can **convert** the number **into a string** with the _built-in_ `str()` function.
+
+```py
+name = 'John Doe'
+age = 26
+
+name_and_age = name + str(age)
+print(name_and_age) # John Doe26
+```
+
+- it **_returns_ the string representation of the given value** _without_ modifying the original value:
+
+&nbsp;
+
+### Repeating Strings
+
+String repetition lets you **repeat a string a specified number of times** using the asterisk (`*`) operator.
+
+```python
+sound = 'ha'
+repeated_sound = sound * 3
+print(repeated_sound) # hahaha
+```
+
+&nbsp;
+
+## Augmented Assignment Operator (`*=`, `+=`, `-=`, etc.)
+
+it performs both the **operation and assignment in one step**.
+
+```py
+name = 'John Doe'
+age = 26
+
+name_and_age = name  # Start with the name
+name_and_age += str(age)  # Append the age as string
+
+print(name_and_age)  # John Doe26
+```
+
+```py
+sound = 'ha'
+sound *= 3
+print(sound) # hahaha
+```
+
+- `sound *= 3` is equivalent to `sound = sound * 3`.
+
+- Both `+=` and `*=` **create a new string** and **assign it to the variable**.
+  - They do NOT modify the "original string".
+
+&nbsp;
+
+## String interpolation
+
+The process of **inserting variables and expressions into a string** is called _string interpolation_.
+
+Python has a category of string called _f-strings_ (short for formatted string literals), which allows you to handle interpolation with a compact and readable syntax.
+
+&nbsp;
+
+### Formatted String Literals OR F-String (`f'{}'`)
+
+F-strings start with `f` (either lowercase or uppercase) **before the quotes**, and allow you to embed variables or expressions inside _replacement fields_ indicated by curly braces (`{}`).
+
+```py
+name = 'John Doe'
+age = 26
+name_and_age = f'My name is {name} and I am {age} years old'
+print(name_and_age) # My name is John Doe and I am 26 years old
+
+num1 = 5
+num2 = 10
+print(f'The sum of {num1} and {num2} is {num1 + num2}') # The sum of 5 and 10 is 15
+```
+
+- Note how you don't need to convert _non-string_ types with the `str()` function.
+
+- The value of the `age`, `num1`, and `num2` variables is _converted into a string_ under the hood during the interpolation process.
+
+&nbsp;
+
+## String Slicing 
 
 &nbsp;
 
